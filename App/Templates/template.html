@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>JFast</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="title" content="AdminLTE v4 | Dashboard" />
+  <meta name="author" content="ColorlibHQ" />
+  <link rel="icon" type="image/png" sizes="192x192" href="App/Templates/assets/img/favicon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.0.12/index.css"
+    integrity="sha256-tXJfXfp6Ewt1ilPzLDtQnJV4hclT9XuaZUKyUvmyr+Q=" crossorigin="anonymous" media="print"
+    onload="this.media='all'" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.11.0/styles/overlayscrollbars.min.css"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    crossorigin="anonymous" />
+  <link href="App/Templates/css/font-awesome.min.css" rel="stylesheet">
+
+
+  <script src="App/Templates/js/jquery.3.2.1.min.js" type="text/javascript"></script>
+  <script src="App/Templates/js/Chart.bundle.min.js"></script>
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apexcharts@3.37.1/dist/apexcharts.css"
+  integrity="sha256-4MX+61mt9NVvvuPjUWdUdyfZfxSB1/Rf9WtqRHgG5S0=" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsvectormap@1.5.3/dist/css/jsvectormap.min.css"
+  integrity="sha256-+uGLJmmTKOqBr+2E6KDYs/NRsHxSkONXFHUL0fy2O/4=" crossorigin="anonymous" />
+  
+  <link rel="stylesheet" href="App/Templates/css/adminlte.css" />
+  <link rel="stylesheet" href="App/Templates/css/custom.css" />
+</head>
+
+<body class="layout-fixed sidebar-expand-lg sidebar-open bg-body-tertiary">
+  <div class="app-wrapper">
+    <nav class="app-header navbar navbar-expand bg-body">
+      <div class="container-fluid">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" data-lte-toggle="sidebar" href="#" role="button">
+              <i class="bi bi-list"></i>
+            </a>
+          </li>
+          <li class="nav-item d-none d-md-block"><a href="index.php" class="nav-link">Home</a></li>
+          <li class="nav-item d-none d-md-block"><a href="?class=VendasForm" class="nav-link">Vendas</a></li>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" data-widget="navbar-search" href="#" role="button">
+              <i class="bi bi-search"></i>
+            </a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link" data-bs-toggle="dropdown" href="#">
+              <i class="bi bi-chat-text"></i>
+              <span class="navbar-badge badge text-bg-danger">3</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
+              <a href="#" class="dropdown-item">
+                <div class="d-flex">
+                  <div class="flex-shrink-0">
+                    <img src="App/Templates/assets/img/user1-128x128.jpg" alt="User Avatar"
+                      class="img-size-50 rounded-circle me-3" />
+                  </div>
+                  <div class="flex-grow-1">
+                    <h3 class="dropdown-item-title">
+                      Brad Diesel
+                      <span class="float-end fs-7 text-danger"><i class="bi bi-star-fill"></i></span>
+                    </h3>
+                    <p class="fs-7">Me ligue sempre que puder...</p>
+                    <p class="fs-7 text-secondary">
+                      <i class="bi bi-clock-fill me-1"></i> Há 4 horas
+                    </p>
+                  </div>
+                </div>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item">
+                <div class="d-flex">
+                  <div class="flex-shrink-0">
+                    <img src="App/Templates/assets/img/user8-128x128.jpg" alt="User Avatar"
+                      class="img-size-50 rounded-circle me-3" />
+                  </div>
+                  <div class="flex-grow-1">
+                    <h3 class="dropdown-item-title">
+                      John Pierce
+                      <span class="float-end fs-7 text-secondary">
+                        <i class="bi bi-star-fill"></i>
+                      </span>
+                    </h3>
+                    <p class="fs-7">Recebi sua mensagem, mano</p>
+                    <p class="fs-7 text-secondary">
+                      <i class="bi bi-clock-fill me-1"></i> Há 4 horas
+                    </p>
+                  </div>
+                </div>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item">
+                <div class="d-flex">
+                  <div class="flex-shrink-0">
+                    <img src="App/Templates/assets/img/user4-128x128.jpg" alt="User Avatar"
+                      class="img-size-50 rounded-circle me-3" />
+                  </div>
+                  <div class="flex-grow-1">
+                    <h3 class="dropdown-item-title">
+                      Nora Silvester
+                      <span class="float-end fs-7 text-warning">
+                        <i class="bi bi-star-fill"></i>
+                      </span>
+                    </h3>
+                    <p class="fs-7">O assunto vai aqui</p>
+                    <p class="fs-7 text-secondary">
+                      <i class="bi bi-clock-fill me-1"></i> Há 4 horas
+                    </p>
+                  </div>
+                </div>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item dropdown-footer">Ver Todas as Mensagens</a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link" data-bs-toggle="dropdown" href="#">
+              <i class="bi bi-bell-fill"></i>
+              <span class="navbar-badge badge text-bg-warning">15</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
+              <span class="dropdown-item dropdown-header">15 Notificações</span>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item">
+                <i class="bi bi-envelope me-2"></i> 4 novas mensagens
+                <span class="float-end text-secondary fs-7">3 min</span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item">
+                <i class="bi bi-people-fill me-2"></i> 8 pedidos de amizade
+                <span class="float-end text-secondary fs-7">12 horas</span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item">
+                <i class="bi bi-file-earmark-fill me-2"></i> 3 novos relatórios
+                <span class="float-end text-secondary fs-7">2 dias</span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item dropdown-footer"> Ver Todas as Notificações </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-lte-toggle="fullscreen">
+              <i data-lte-icon="maximize" class="bi bi-arrows-fullscreen"></i>
+              <i data-lte-icon="minimize" class="bi bi-fullscreen-exit" style="display: none"></i>
+            </a>
+          </li>
+          <li class="nav-item dropdown user-menu">
+            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+              <img src="App/Templates/assets/img/user-perfil.jpg" class="user-image rounded-circle shadow"
+                alt="User Image" />
+              <span class="d-none d-md-inline">Scarlett Johansson</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
+              <li class="user-header text-bg-primary">
+                <img src="App/Templates/assets/img/user-perfil.jpg" class="rounded-circle shadow" alt="User Image" />
+                <p>
+                  Scarlett Johansson - Atriz
+                  <small>Membro desde de 2026</small>
+                </p>
+              </li>
+              <li class="user-body">
+                <div class="row">
+                  <div class="col-4 text-center"><a href="#">Seguidores</a></div>
+                  <div class="col-4 text-center"><a href="#">Vendas</a></div>
+                  <div class="col-4 text-center"><a href="#">Amigos</a></div>
+                </div>
+              </li>
+              <li class="user-footer">
+                <a href="#" class="btn btn-default btn-flat">Perfil</a>
+                <a href="index.php?class=LoginForm&method=onLogout" class="btn btn-default btn-flat float-end">Sair</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark">
+      <div class="sidebar-brand">
+        <a href="index.php" class="brand-link">
+          <img src="App/Templates/assets/img/logo.png" alt="AdminLTE Logo" class="brand-image opacity-75 shadow" />
+          <span class="brand-text fw-light">JFast</span>
+        </a>
+      </div>
+      <div class="sidebar-wrapper">
+        <nav class="mt-2">
+          <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" role="navigation"
+            aria-label="Main navigation" data-accordion="false" id="navigation">
+            <li class="nav-item">
+            <li class="nav-item">
+              <a href="?class=DashboardView" class="nav-link">
+                <i class="nav-icon bi bi-speedometer"></i>
+                <p>Dashboard</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="?class=VendasForm" class="nav-link">
+                <i class="nav-icon bi bi-cart3"></i>
+                <p>Vendas</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">
+                <i class="nav-icon bi bi-list-task"></i>
+                <p>
+                  Cadastros
+                  <i class="nav-arrow bi bi-chevron-right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview">
+                <li class="nav-item">
+                  <a href="?class=CidadesFormList" class="nav-link">
+                    <i class="nav-icon bi bi-geo-alt"></i>
+                    <p>Cidades</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=FabricantesFormList" class="nav-link">
+                    <i class="nav-icon bi bi-buildings"></i>
+                    <p>Fabricantes</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=ProdutosList" class="nav-link">
+                    <i class="nav-icon bi bi-bag-check-fill"></i>
+                    <p>Produtos</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=PessoasList" class="nav-link">
+                    <i class="nav-icon bi bi-people"></i>
+                    <p>Pessoas</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=UserList" class="nav-link">
+                    <i class="nav-icon bi bi-person-square"></i>
+                    <p>Usuários</p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">
+                <i class="nav-icon bi bi-graph-up"></i>
+                <p>
+                  Relatórios
+                  <i class="nav-arrow bi bi-chevron-right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview">
+                <li class="nav-item">
+                  <a href="?class=VendasReport" class="nav-link">
+                    <i class="nav-icon bi bi-file-earmark-text"></i>
+                    <p>Vendas</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=ContasReport" class="nav-link">
+                    <i class="nav-icon bi bi-file-earmark-text"></i>
+                    <p>Contas</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=ProdutosReport" class="nav-link">
+                    <i class="nav-icon bi bi-file-earmark-text"></i>
+                    <p>Produtos</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=PessoasReport" class="nav-link">
+                    <i class="nav-icon bi bi-file-earmark-text"></i>
+                    <p>Pessoas</p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">
+                <i class="nav-icon bi bi-bar-chart-line-fill"></i>
+                <p>
+                  Gráficos
+                  <i class="nav-arrow bi bi-chevron-right"></i>
+                </p>
+              </a>
+              <ul class="nav nav-treeview">
+                <li class="nav-item">
+                  <a href="?class=VendasMesChart" class="nav-link">
+                    <i class="nav-icon bi bi-bar-chart-line"></i>
+                    <p>Vendas Mês</p>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="?class=VendasTipoChart" class="nav-link">
+                    <i class="nav-icon bi bi-pie-chart-fill"></i>
+                    <p>Vendas Tipo</p>
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+    <main class="app-main">
+      <div class="app-content-header">
+        <div class="container-fluid">
+          <div class="row">
+            <!-- breadcrumb -->
+          </div>
+        </div>
+      </div>
+      <div class="app-content">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-12">
+              <div id="container">
+                <div id="charge"></div>
+              </div>
+              {content}
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="app-footer">
+      <div class="float-end d-none d-sm-inline"> Júlio Valente </div>
+      <strong>
+        Copyright &copy; 2026&nbsp;
+        <a href="#" class="text-decoration-none">JFast</a>
+      </strong>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.11.0/browser/overlayscrollbars.browser.es6.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+  <script src="App/Templates/js/adminlte.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
